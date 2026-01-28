@@ -38,7 +38,7 @@ sora-no-kiseki-1st/
 
 1.  **克隆项目**
     ```bash
-    git clone <repository_url>
+    git clone https://github.com/OkamiFeng/Sora-no-Kiseki-FC-Orbment-Calculator.git
     cd sora-no-kiseki-1st
     ```
 
