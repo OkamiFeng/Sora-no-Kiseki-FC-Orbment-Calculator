@@ -1,0 +1,1328 @@
+{
+    "characters": {
+        "エステル": {
+            "name": "エステル",
+            "lines": {
+                "0": [
+                    "All"
+                ],
+                "1": [
+                    "All",
+                    "All",
+                    "All"
+                ],
+                "2": [
+                    "All",
+                    "All"
+                ]
+            }
+        },
+        "ヨシュア": {
+            "name": "ヨシュア",
+            "lines": {
+                "0": [
+                    "Time"
+                ],
+                "1": [
+                    "All",
+                    "All",
+                    "Time",
+                    "All"
+                ],
+                "2": [
+                    "All"
+                ]
+            }
+        },
+        "シェラザード": {
+            "name": "シェラザード",
+            "lines": {
+                "0": [
+                    "Wind"
+                ],
+                "1": [
+                    "All"
+                ],
+                "2": [
+                    "All",
+                    "Wind",
+                    "All",
+                    "All"
+                ]
+            }
+        },
+        "オリビエ": {
+            "name": "オリビエ",
+            "lines": {
+                "0": [
+                    "Mirage"
+                ],
+                "1": [
+                    "All",
+                    "All",
+                    "All",
+                    "All",
+                    "All"
+                ]
+            }
+        },
+        "クローゼ": {
+            "name": "クローゼ",
+            "lines": {
+                "0": [
+                    "Water"
+                ],
+                "1": [
+                    "All",
+                    "All",
+                    "Water",
+                    "All",
+                    "All"
+                ]
+            }
+        },
+        "アガット": {
+            "name": "アガット",
+            "lines": {
+                "0": [
+                    "Fire"
+                ],
+                "1": [
+                    "All",
+                    "All"
+                ],
+                "2": [
+                    "All"
+                ],
+                "3": [
+                    "Fire",
+                    "All"
+                ]
+            }
+        },
+        "ティータ": {
+            "name": "ティータ",
+            "lines": {
+                "0": [
+                    "Space"
+                ],
+                "1": [
+                    "All"
+                ],
+                "2": [
+                    "All",
+                    "Space",
+                    "All"
+                ],
+                "3": [
+                    "All"
+                ]
+            }
+        },
+        "ジン": {
+            "name": "ジン",
+            "lines": {
+                "0": [
+                    "Earth"
+                ],
+                "1": [
+                    "All",
+                    "All"
+                ],
+                "2": [
+                    "All"
+                ],
+                "3": [
+                    "All"
+                ],
+                "4": [
+                    "Earth"
+                ]
+            }
+        }
+    },
+    "orbments": {
+        "防御１": {
+            "name": "防御１",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 1
+            },
+            "effect": "DEF+5%"
+        },
+        "防御２": {
+            "name": "防御２",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 2
+            },
+            "effect": "DEF+10%"
+        },
+        "防御３": {
+            "name": "防御３",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 3
+            },
+            "effect": "DEF+15%"
+        },
+        "防御３+": {
+            "name": "防御３+",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 3
+            },
+            "effect": "DEF+20%"
+        },
+        "破坏１": {
+            "name": "破坏１",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 1
+            },
+            "effect": "STR+10、造成眩晕值+15%"
+        },
+        "破坏２": {
+            "name": "破坏２",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 2
+            },
+            "effect": "STR+20、造成眩晕值+20%"
+        },
+        "破坏３": {
+            "name": "破坏３",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 3
+            },
+            "effect": "STR+30、造成眩晕值+25%"
+        },
+        "破坏３+": {
+            "name": "破坏３+",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 3
+            },
+            "effect": "STR+50、造成眩晕值+30%"
+        },
+        "毒之刃": {
+            "name": "毒之刃",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 1
+            },
+            "effect": "普通攻击·战技有15%概率附加“中毒”"
+        },
+        "石化之刃": {
+            "name": "石化之刃",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 2
+            },
+            "effect": "普通攻击·战技有10%概率附加“石化”"
+        },
+        "黄玉之盾": {
+            "name": "黄玉之盾",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 2,
+                "Mirage": 2
+            },
+            "effect": "危机时4回合DEF·ADF↑"
+        },
+        "耀脉": {
+            "name": "耀脉",
+            "element": "Earth",
+            "attributes": {
+                "Earth": 3,
+                "Wind": 3
+            },
+            "effect": "装备者以指令战斗打倒敌人时获得的耀晶石量+30%"
+        },
+        "精神１": {
+            "name": "精神１",
+            "element": "Water",
+            "attributes": {
+                "Water": 1
+            },
+            "effect": "ATS+5%"
+        },
+        "精神２": {
+            "name": "精神２",
+            "element": "Water",
+            "attributes": {
+                "Water": 2
+            },
+            "effect": "ATS+10%"
+        },
+        "精神３": {
+            "name": "精神３",
+            "element": "Water",
+            "attributes": {
+                "Water": 3
+            },
+            "effect": "ATS+15%"
+        },
+        "精神３+": {
+            "name": "精神３+",
+            "element": "Water",
+            "attributes": {
+                "Water": 3
+            },
+            "effect": "ATS+20%"
+        },
+        "ＨＰ１": {
+            "name": "ＨＰ１",
+            "element": "Water",
+            "attributes": {
+                "Water": 1
+            },
+            "effect": "HP上限提升10%"
+        },
+        "ＨＰ２": {
+            "name": "ＨＰ２",
+            "element": "Water",
+            "attributes": {
+                "Water": 2
+            },
+            "effect": "HP上限提升20%"
+        },
+        "ＨＰ３": {
+            "name": "ＨＰ３",
+            "element": "Water",
+            "attributes": {
+                "Water": 3
+            },
+            "effect": "HP上限提升30%"
+        },
+        "ＨＰ３+": {
+            "name": "ＨＰ３+",
+            "element": "Water",
+            "attributes": {
+                "Water": 3
+            },
+            "effect": "HP上限提升40%"
+        },
+        "冻结之刃": {
+            "name": "冻结之刃",
+            "element": "Water",
+            "attributes": {
+                "Water": 2
+            },
+            "effect": "普通攻击·战技有10%概率附加“冻结”"
+        },
+        "苍玉之盾": {
+            "name": "苍玉之盾",
+            "element": "Water",
+            "attributes": {
+                "Water": 2,
+                "Fire": 2
+            },
+            "effect": "危机时4回合“逐渐回复HP”"
+        },
+        "治愈": {
+            "name": "治愈",
+            "element": "Water",
+            "attributes": {
+                "Water": 2,
+                "Wind": 2
+            },
+            "effect": "在原野中逐渐回复HP"
+        },
+        "慈爱": {
+            "name": "慈爱",
+            "element": "Water",
+            "attributes": {
+                "Water": 3,
+                "Earth": 3
+            },
+            "effect": "回复魔法的效果+30%"
+        },
+        "攻击１": {
+            "name": "攻击１",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 1
+            },
+            "effect": "STR+5%、DEF-5%"
+        },
+        "攻击２": {
+            "name": "攻击２",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 2
+            },
+            "effect": "STR+10%、DEF-10%"
+        },
+        "攻击３": {
+            "name": "攻击３",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 3
+            },
+            "effect": "STR+15%、DEF-15%"
+        },
+        "攻击３+": {
+            "name": "攻击３+",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 3
+            },
+            "effect": "STR+20%、DEF-15%"
+        },
+        "必杀１": {
+            "name": "必杀１",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 1
+            },
+            "effect": "必杀率+3%"
+        },
+        "必杀２": {
+            "name": "必杀２",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 2
+            },
+            "effect": "必杀率+6%"
+        },
+        "必杀３": {
+            "name": "必杀３",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 3
+            },
+            "effect": "必杀率+9%"
+        },
+        "必杀３+": {
+            "name": "必杀３+",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 3
+            },
+            "effect": "SPD+7、必杀率+10%"
+        },
+        "炎伤之刃": {
+            "name": "炎伤之刃",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 1
+            },
+            "effect": "普通攻击·战技有15%概率附加“炎伤”"
+        },
+        "封技之刃": {
+            "name": "封技之刃",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 2
+            },
+            "effect": "普通攻击·战技有15%概率附加“封技”"
+        },
+        "红玉之盾": {
+            "name": "红玉之盾",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 2,
+                "Earth": 2
+            },
+            "effect": "危机时4回合STR↑"
+        },
+        "机功": {
+            "name": "机功",
+            "element": "Fire",
+            "attributes": {
+                "Fire": 3,
+                "Wind": 3
+            },
+            "effect": "在原野中逐渐回复EP"
+        },
+        "魔防１": {
+            "name": "魔防１",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 1
+            },
+            "effect": "魔法回避率+3%、ADF+5%"
+        },
+        "魔防２": {
+            "name": "魔防２",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 2
+            },
+            "effect": "魔法回避率+6%、ADF+10%"
+        },
+        "魔防３": {
+            "name": "魔防３",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 3
+            },
+            "effect": "魔法回避率+9%、ADF+15%"
+        },
+        "魔防３+": {
+            "name": "魔防３+",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 3
+            },
+            "effect": "SPD+7、魔法回避率+10%、ADF+20%"
+        },
+        "回避１": {
+            "name": "回避１",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 1
+            },
+            "effect": "回避率+3%"
+        },
+        "回避２": {
+            "name": "回避２",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 2
+            },
+            "effect": "回避率+6%"
+        },
+        "回避３": {
+            "name": "回避３",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 3
+            },
+            "effect": "回避率+9%"
+        },
+        "回避３+": {
+            "name": "回避３+",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 3
+            },
+            "effect": "SPD+7、回避率+10%"
+        },
+        "睡眠之刃": {
+            "name": "睡眠之刃",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 2
+            },
+            "effect": "普通攻击·战技有15%概率附加“睡眠”"
+        },
+        "翠玉之盾": {
+            "name": "翠玉之盾",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 2,
+                "Space": 2
+            },
+            "effect": "危机时2回合“心眼”"
+        },
+        "异香": {
+            "name": "异香",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 3,
+                "Earth": 3,
+                "Water": 3,
+                "Fire": 3
+            },
+            "effect": "在原野及指令战斗中，更容易被敌人锁定"
+        },
+        "暴威": {
+            "name": "暴威",
+            "element": "Wind",
+            "attributes": {
+                "Wind": 3,
+                "Time": 3
+            },
+            "effect": "剩余HP越少，造成的魔法伤害越高（最高+200%）"
+        },
+        "行动力１": {
+            "name": "行动力１",
+            "element": "Time",
+            "attributes": {
+                "Time": 1
+            },
+            "effect": "SPD+10%"
+        },
+        "行动力２": {
+            "name": "行动力２",
+            "element": "Time",
+            "attributes": {
+                "Time": 2
+            },
+            "effect": "SPD+20%"
+        },
+        "行动力３": {
+            "name": "行动力３",
+            "element": "Time",
+            "attributes": {
+                "Time": 3
+            },
+            "effect": "SPD+30%"
+        },
+        "行动力３+": {
+            "name": "行动力３+",
+            "element": "Time",
+            "attributes": {
+                "Time": 3
+            },
+            "effect": "SPD+40%"
+        },
+        "驱动１": {
+            "name": "驱动１",
+            "element": "Time",
+            "attributes": {
+                "Time": 1,
+                "Mirage": 1
+            },
+            "effect": "ATS+10、魔法驱动时间0.7倍"
+        },
+        "驱动２": {
+            "name": "驱动２",
+            "element": "Time",
+            "attributes": {
+                "Time": 2,
+                "Space": 1,
+                "Mirage": 2
+            },
+            "effect": "ATS+20、魔法驱动时间0.5倍"
+        },
+        "驱动３": {
+            "name": "驱动３",
+            "element": "Time",
+            "attributes": {
+                "Time": 3,
+                "Space": 2,
+                "Mirage": 3
+            },
+            "effect": "ATS+30、魔法驱动时间0.3倍"
+        },
+        "驱动３+": {
+            "name": "驱动３+",
+            "element": "Time",
+            "attributes": {
+                "Time": 3,
+                "Space": 2,
+                "Mirage": 3
+            },
+            "effect": "ATS+50、魔法驱动时间0.2倍"
+        },
+        "暗之刃": {
+            "name": "暗之刃",
+            "element": "Time",
+            "attributes": {
+                "Time": 1
+            },
+            "effect": "普通攻击·战技有15%概率附加“黑暗”"
+        },
+        "灭之刃": {
+            "name": "灭之刃",
+            "element": "Time",
+            "attributes": {
+                "Time": 3
+            },
+            "effect": "STR+25、普通攻击·战技有10%概率附加“即死”"
+        },
+        "暗玉之盾": {
+            "name": "暗玉之盾",
+            "element": "Time",
+            "attributes": {
+                "Time": 3,
+                "Water": 3
+            },
+            "effect": "SPD+7、危机时4回合SPD·MOV↑"
+        },
+        "豪运": {
+            "name": "豪运",
+            "element": "Time",
+            "attributes": {
+                "Time": 5,
+                "Earth": 5
+            },
+            "effect": "装备者以指令战斗打倒敌人时道具掉落率+50%"
+        },
+        "命中１": {
+            "name": "命中１",
+            "element": "Space",
+            "attributes": {
+                "Space": 1
+            },
+            "effect": "STR+10、命中率+60%"
+        },
+        "命中２": {
+            "name": "命中２",
+            "element": "Space",
+            "attributes": {
+                "Space": 2
+            },
+            "effect": "STR+20、命中率+80%"
+        },
+        "命中３": {
+            "name": "命中３",
+            "element": "Space",
+            "attributes": {
+                "Space": 3
+            },
+            "effect": "STR+30、命中率+100%"
+        },
+        "命中３+": {
+            "name": "命中３+",
+            "element": "Space",
+            "attributes": {
+                "Space": 3
+            },
+            "effect": "STR+50、命中率+150%"
+        },
+        "省ＥＰ１": {
+            "name": "省ＥＰ１",
+            "element": "Space",
+            "attributes": {
+                "Space": 1,
+                "Time": 1
+            },
+            "effect": "消耗EP变为0.7倍"
+        },
+        "省ＥＰ２": {
+            "name": "省ＥＰ２",
+            "element": "Space",
+            "attributes": {
+                "Space": 2,
+                "Time": 2,
+                "Mirage": 1
+            },
+            "effect": "消耗EP变为0.6倍"
+        },
+        "省ＥＰ３": {
+            "name": "省ＥＰ３",
+            "element": "Space",
+            "attributes": {
+                "Space": 3,
+                "Time": 3,
+                "Mirage": 2
+            },
+            "effect": "消耗EP变为0.5倍"
+        },
+        "省ＥＰ３+": {
+            "name": "省ＥＰ３+",
+            "element": "Space",
+            "attributes": {
+                "Space": 3,
+                "Time": 3,
+                "Mirage": 2
+            },
+            "effect": "消耗EP变为0.4倍"
+        },
+        "封魔之刃": {
+            "name": "封魔之刃",
+            "element": "Space",
+            "attributes": {
+                "Space": 3
+            },
+            "effect": "STR+25、普通攻击·战技有30%概率附加“封魔”"
+        },
+        "黄金之盾": {
+            "name": "黄金之盾",
+            "element": "Space",
+            "attributes": {
+                "Space": 3,
+                "Earth": 3
+            },
+            "effect": "DEF·ADF+50、危机时4回合“逐渐回复CP”"
+        },
+        "天启": {
+            "name": "天启",
+            "element": "Space",
+            "attributes": {
+                "Space": 5,
+                "Water": 5
+            },
+            "effect": "范围魔法效果+5m"
+        },
+        "孤剑": {
+            "name": "孤剑",
+            "element": "Space",
+            "attributes": {
+                "Space": 5,
+                "Fire": 5
+            },
+            "effect": "剩余HP越少，造成的物理伤害越高（最高+200%）"
+        },
+        "妨碍１": {
+            "name": "妨碍１",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 1
+            },
+            "effect": "攻击时有30%概率触发“解除驱动/延迟极小”"
+        },
+        "妨碍２": {
+            "name": "妨碍２",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 2
+            },
+            "effect": "攻击时有60%概率触发“解除驱动/延迟极小”"
+        },
+        "妨碍３": {
+            "name": "妨碍３",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 3
+            },
+            "effect": "攻击时有90%概率触发“解除驱动/延迟极小”"
+        },
+        "妨碍３+": {
+            "name": "妨碍３+",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 3
+            },
+            "effect": "STR+50、攻击时有100%概率触发“解除驱动/延迟极小”"
+        },
+        "ＥＰ１": {
+            "name": "ＥＰ１",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 1,
+                "Space": 1
+            },
+            "effect": "EP上限提升20%"
+        },
+        "ＥＰ２": {
+            "name": "ＥＰ２",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 2,
+                "Time": 1,
+                "Space": 2
+            },
+            "effect": "EP上限提升35%"
+        },
+        "ＥＰ３": {
+            "name": "ＥＰ３",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 3,
+                "Time": 2,
+                "Space": 3
+            },
+            "effect": "EP上限提升50%"
+        },
+        "ＥＰ３+": {
+            "name": "ＥＰ３+",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 3,
+                "Time": 2,
+                "Space": 3
+            },
+            "effect": "EP上限提升65%"
+        },
+        "混沌之刃": {
+            "name": "混沌之刃",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 3
+            },
+            "effect": "STR+25、普通攻击·战技有15%概率附加“混乱”"
+        },
+        "白银之盾": {
+            "name": "白银之盾",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 3,
+                "Fire": 3
+            },
+            "effect": "DEF·ADF+50、危机时4回合ATS↑"
+        },
+        "阳炎": {
+            "name": "阳炎",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 3,
+                "Time": 3,
+                "Space": 3
+            },
+            "effect": "在原野及指令战斗中，不易成为敌人的目标"
+        },
+        "叶隐": {
+            "name": "叶隐",
+            "element": "Mirage",
+            "attributes": {
+                "Mirage": 5,
+                "Wind": 5
+            },
+            "effect": "命中率+100%、必杀率+10%、回避率·魔法回避率+25%"
+        }
+    },
+    "arts": [
+        {
+            "name": "石之锤",
+            "element": "地",
+            "type": "攻击魔法",
+            "requirements": {
+                "Earth": 1
+            },
+            "power": "175（C+）",
+            "desc": "石化10%"
+        },
+        {
+            "name": "大地之枪",
+            "element": "地",
+            "type": "攻击魔法",
+            "requirements": {
+                "Earth": 2
+            },
+            "power": "175（C+）",
+            "desc": "石化20%"
+        },
+        {
+            "name": "石化吐息",
+            "element": "地",
+            "type": "攻击魔法",
+            "requirements": {
+                "Earth": 3,
+                "Wind": 2
+            },
+            "power": "200（B）",
+            "desc": "中毒·石化30%"
+        },
+        {
+            "name": "陨石冲击",
+            "element": "地",
+            "type": "攻击魔法",
+            "requirements": {
+                "Earth": 4
+            },
+            "power": "250（A）",
+            "desc": "晕眩·大"
+        },
+        {
+            "name": "泰坦之咆哮",
+            "element": "地",
+            "type": "攻击魔法",
+            "requirements": {
+                "Earth": 5,
+                "Space": 3
+            },
+            "power": "300（S）",
+            "desc": "DEF↓"
+        },
+        {
+            "name": "大地防护",
+            "element": "地",
+            "type": "辅助魔法",
+            "requirements": {
+                "Earth": 2,
+                "Mirage": 2
+            },
+            "power": "—",
+            "desc": "护盾小"
+        },
+        {
+            "name": "大地之墙",
+            "element": "地",
+            "type": "辅助魔法",
+            "requirements": {
+                "Earth": 4,
+                "Space": 3
+            },
+            "power": "—",
+            "desc": "完全防御"
+        },
+        {
+            "name": "结晶防护",
+            "element": "地",
+            "type": "辅助魔法",
+            "requirements": {
+                "Earth": 1,
+                "Space": 1
+            },
+            "power": "—",
+            "desc": "5回合DEF↑/逐渐回复HP/解除能力降低"
+        },
+        {
+            "name": "高压水块",
+            "element": "水",
+            "type": "攻击魔法",
+            "requirements": {
+                "Water": 1
+            },
+            "power": "175（C+）",
+            "desc": "封魔30%"
+        },
+        {
+            "name": "水蓝冲击",
+            "element": "水",
+            "type": "攻击魔法",
+            "requirements": {
+                "Water": 3
+            },
+            "power": "275（A+）",
+            "desc": "封魔60%"
+        },
+        {
+            "name": "钻石星尘",
+            "element": "水",
+            "type": "攻击魔法",
+            "requirements": {
+                "Water": 5,
+                "Space": 5
+            },
+            "power": "325（S+）",
+            "desc": "冻结40%"
+        },
+        {
+            "name": "回复术",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 1
+            },
+            "power": "—",
+            "desc": "回复HP小"
+        },
+        {
+            "name": "中回复术",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 3
+            },
+            "power": "—",
+            "desc": "回复HP中"
+        },
+        {
+            "name": "大回复术",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 5,
+                "Space": 5
+            },
+            "power": "—",
+            "desc": "回复HP大"
+        },
+        {
+            "name": "回复术·复",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 2,
+                "Space": 2
+            },
+            "power": "—",
+            "desc": "回复HP小"
+        },
+        {
+            "name": "中回复术·复",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 4,
+                "Wind": 2,
+                "Space": 2
+            },
+            "power": "—",
+            "desc": "回复HP中"
+        },
+        {
+            "name": "治愈术",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 1,
+                "Mirage": 1
+            },
+            "power": "—",
+            "desc": "回复HP10%/解除减益"
+        },
+        {
+            "name": "治愈术·复",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 3,
+                "Mirage": 2
+            },
+            "power": "—",
+            "desc": "回复HP20%/解除减益"
+        },
+        {
+            "name": "复活术",
+            "element": "水",
+            "type": "回复魔法",
+            "requirements": {
+                "Water": 4,
+                "Space": 2
+            },
+            "power": "—",
+            "desc": "复活/回复HP小"
+        },
+        {
+            "name": "火焰箭",
+            "element": "火",
+            "type": "攻击魔法",
+            "requirements": {
+                "Fire": 1
+            },
+            "power": "175（C+）",
+            "desc": "炎伤20%"
+        },
+        {
+            "name": "烈火箭",
+            "element": "火",
+            "type": "攻击魔法",
+            "requirements": {
+                "Fire": 2
+            },
+            "power": "200（B）",
+            "desc": "炎伤30%"
+        },
+        {
+            "name": "燃烧之息",
+            "element": "火",
+            "type": "攻击魔法",
+            "requirements": {
+                "Fire": 3,
+                "Wind": 2
+            },
+            "power": "250（A）",
+            "desc": "炎伤40%"
+        },
+        {
+            "name": "火焰箭·改",
+            "element": "火",
+            "type": "攻击魔法",
+            "requirements": {
+                "Fire": 4
+            },
+            "power": "300（S）",
+            "desc": "炎伤50%"
+        },
+        {
+            "name": "螺旋之炎",
+            "element": "火",
+            "type": "攻击魔法",
+            "requirements": {
+                "Fire": 5,
+                "Wind": 2,
+                "Space": 4
+            },
+            "power": "325（S+）",
+            "desc": "炎伤60%"
+        },
+        {
+            "name": "火山之咆哮",
+            "element": "火",
+            "type": "攻击魔法",
+            "requirements": {
+                "Fire": 5,
+                "Earth": 3,
+                "Mirage": 5
+            },
+            "power": "350（SS）",
+            "desc": "炎伤90%"
+        },
+        {
+            "name": "强音之力",
+            "element": "火",
+            "type": "辅助魔法",
+            "requirements": {
+                "Fire": 1,
+                "Mirage": 1
+            },
+            "power": "—",
+            "desc": "5回合STR↑/CP逐渐上升/解除能力降低"
+        },
+        {
+            "name": "风之轮",
+            "element": "风",
+            "type": "攻击魔法",
+            "requirements": {
+                "Wind": 1
+            },
+            "power": "175（C+）",
+            "desc": "黑暗20%"
+        },
+        {
+            "name": "风之领域",
+            "element": "风",
+            "type": "攻击魔法",
+            "requirements": {
+                "Wind": 3
+            },
+            "power": "200（B）",
+            "desc": "黑暗40%"
+        },
+        {
+            "name": "狂怒风暴",
+            "element": "风",
+            "type": "攻击魔法",
+            "requirements": {
+                "Wind": 4,
+                "Time": 2,
+                "Mirage": 2
+            },
+            "power": "300（S）",
+            "desc": "黑暗60%"
+        },
+        {
+            "name": "雷光",
+            "element": "风",
+            "type": "攻击魔法",
+            "requirements": {
+                "Wind": 3,
+                "Space": 2
+            },
+            "power": "250（A）",
+            "desc": "封技20%"
+        },
+        {
+            "name": "电浆波动",
+            "element": "风",
+            "type": "攻击魔法",
+            "requirements": {
+                "Wind": 5,
+                "Fire": 3,
+                "Space": 5
+            },
+            "power": "325（S+）",
+            "desc": "封技40%"
+        },
+        {
+            "name": "风之防壁",
+            "element": "风",
+            "type": "辅助魔法",
+            "requirements": {
+                "Wind": 2,
+                "Mirage": 2
+            },
+            "power": "—",
+            "desc": "5回合免疫减益效果/5回合ADF↑/解除能力降低"
+        },
+        {
+            "name": "风之翼击",
+            "element": "风",
+            "type": "辅助魔法",
+            "requirements": {
+                "Wind": 4,
+                "Mirage": 4
+            },
+            "power": "—",
+            "desc": "5回合ATS↑/5回合心眼/解除能力降低"
+        },
+        {
+            "name": "心灵之霞",
+            "element": "时",
+            "type": "攻击魔法",
+            "requirements": {
+                "Time": 1
+            },
+            "power": "200（B）",
+            "desc": "晕眩·大"
+        },
+        {
+            "name": "暗影之矛",
+            "element": "时",
+            "type": "攻击魔法",
+            "requirements": {
+                "Time": 2
+            },
+            "power": "250（A）",
+            "desc": "即死10%"
+        },
+        {
+            "name": "地狱之门",
+            "element": "时",
+            "type": "攻击魔法",
+            "requirements": {
+                "Time": 3,
+                "Fire": 2,
+                "Space": 2
+            },
+            "power": "275（A+）",
+            "desc": "中毒90%"
+        },
+        {
+            "name": "苍白炼狱",
+            "element": "时",
+            "type": "攻击魔法",
+            "requirements": {
+                "Time": 5,
+                "Mirage": 5
+            },
+            "power": "300（S）",
+            "desc": "黑暗30%/STR↓"
+        },
+        {
+            "name": "时间加速",
+            "element": "时",
+            "type": "辅助魔法",
+            "requirements": {
+                "Time": 1,
+                "Space": 1
+            },
+            "power": "—",
+            "desc": "5回合SPD·MOV↑/解除能力降低"
+        },
+        {
+            "name": "时间加速·改",
+            "element": "时",
+            "type": "辅助魔法",
+            "requirements": {
+                "Time": 3,
+                "Space": 3
+            },
+            "power": "—",
+            "desc": "加速/5回合SPD·MOV↑↑/解除能力降低"
+        },
+        {
+            "name": "魔力封锁",
+            "element": "时",
+            "type": "妨碍魔法",
+            "requirements": {
+                "Time": 2,
+                "Mirage": 2
+            },
+            "power": "—",
+            "desc": "解除驱动/封魔200%/消除增益"
+        },
+        {
+            "name": "全面魔力封锁",
+            "element": "时",
+            "type": "妨碍魔法",
+            "requirements": {
+                "Time": 3,
+                "Mirage": 3
+            },
+            "power": "—",
+            "desc": "解除驱动/封魔200%/消除增益"
+        },
+        {
+            "name": "神圣祝福",
+            "element": "幻",
+            "type": "辅助魔法",
+            "requirements": {
+                "Mirage": 2,
+                "Water": 1,
+                "Wind": 1,
+                "Space": 1
+            },
+            "power": "—",
+            "desc": "5回合所有能力↑/解除能力降低"
+        },
+        {
+            "name": "混沌利刃",
+            "element": "幻",
+            "type": "妨碍魔法",
+            "requirements": {
+                "Mirage": 3
+            },
+            "power": "—",
+            "desc": "混乱·中毒90%/DEF·ADF·SPD↓↓"
+        }
+    ]
+}

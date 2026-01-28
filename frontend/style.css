@@ -1,0 +1,687 @@
+:root {
+    --primary-hue: 210;
+    --primary-color: hsl(var(--primary-hue), 80%, 60%);
+    --secondary-color: hsl(35, 90%, 60%);
+    /* Gold/Amber */
+    --bg-dark: hsl(220, 40%, 10%);
+    --glass-bg: rgba(15, 23, 42, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-highlight: rgba(255, 255, 255, 0.05);
+
+    --elem-earth: #B87333;
+    --elem-water: #3399FF;
+    --elem-fire: #FF5533;
+    --elem-wind: #33CC66;
+    --elem-time: #111111;
+    --elem-space: #FFD700;
+    --elem-mirage: #CCCCCC;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Outfit', 'Noto Sans SC', sans-serif;
+    color: #fff;
+    /* Use the generated background image */
+    background: url('./assets/background.png') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.4);
+    /* Darken slightly to make text readable */
+    z-index: -1;
+    pointer-events: none;
+    backdrop-filter: blur(2px);
+    /* Slight blur for depth */
+}
+
+.app-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+header h1 {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    text-transform: uppercase;
+}
+
+header h1 small {
+    display: block;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-top: 0.2rem;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 2rem;
+    flex: 1;
+    min-height: 0;
+    /* Fix grid overflow */
+}
+
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-panel:hover {
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.4);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* Character Select */
+.character-select-wrapper {
+    position: relative;
+    width: 200px;
+}
+
+select {
+    width: 100%;
+    appearance: none;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+select option {
+    background: var(--bg-dark);
+    color: #fff;
+}
+
+select:hover,
+select:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.select-arrow {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Lines Visualizer */
+.lines-container {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.line-group {
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.line-label {
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.3);
+    letter-spacing: 2px;
+}
+
+.slots-track {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    /* Space for connectors */
+    padding: 1rem 2rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    position: relative;
+}
+
+/* Draw connector lines via pseudo element on track or slots? 
+   Let's assume linear layout for now. 
+   To make it look like a chain, we add lines between slots.
+*/
+.slots-track::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 2rem;
+    right: 2rem;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: 0;
+}
+
+.slot {
+    width: 50px;
+    height: 50px;
+    background: rgba(30, 41, 59, 0.8);
+    border: 2px solid var(--glass-border);
+    border-radius: 50%;
+    position: relative;
+    z-index: 1;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.slot:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(51, 153, 255, 0.3);
+    border-color: var(--primary-color);
+}
+
+.slot.restricted {
+    border-style: dashed;
+}
+
+/* Element Colors for Slots borders/glows */
+.slot[data-restriction="Earth"] {
+    border-color: var(--elem-earth);
+}
+
+.slot[data-restriction="Water"] {
+    border-color: var(--elem-water);
+}
+
+.slot[data-restriction="Fire"] {
+    border-color: var(--elem-fire);
+}
+
+.slot[data-restriction="Wind"] {
+    border-color: var(--elem-wind);
+}
+
+.slot[data-restriction="Time"] {
+    border-color: var(--elem-time);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.slot[data-restriction="Space"] {
+    border-color: var(--elem-space);
+}
+
+.slot[data-restriction="Mirage"] {
+    border-color: var(--elem-mirage);
+}
+
+.slot-content {
+    font-size: 0.7rem;
+    text-align: center;
+    pointer-events: none;
+    line-height: 1.1;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.slot-content.empty {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+/* Attributes Summary Table */
+.attributes-summary-panel {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.attributes-summary-panel h3 {
+    font-size: 0.9rem;
+    color: var(--secondary-color);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.attr-table {
+    display: grid;
+    grid-template-columns: 60px repeat(7, 1fr);
+    /* Label + 7 Elements */
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    align-items: center;
+}
+
+.attr-header {
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    font-size: 0.7rem;
+}
+
+.attr-row-label {
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 600;
+}
+
+.attr-cell {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+    padding: 0.2rem;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.4);
+    /* Dim by default */
+}
+
+.attr-cell.active {
+    color: #fff;
+    font-weight: 700;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);
+}
+
+/* Specific active colors per column? Optional but nice */
+.attr-cell.active.earth {
+    background: rgba(184, 115, 51, 0.3);
+    border: 1px solid var(--elem-earth);
+}
+
+.attr-cell.active.water {
+    background: rgba(51, 153, 255, 0.3);
+    border: 1px solid var(--elem-water);
+}
+
+.attr-cell.active.fire {
+    background: rgba(255, 85, 51, 0.3);
+    border: 1px solid var(--elem-fire);
+}
+
+.attr-cell.active.wind {
+    background: rgba(51, 204, 102, 0.3);
+    border: 1px solid var(--elem-wind);
+}
+
+.attr-cell.active.time {
+    background: rgba(50, 50, 50, 0.5);
+    border: 1px solid #666;
+}
+
+.attr-cell.active.space {
+    background: rgba(255, 215, 0, 0.2);
+    border: 1px solid var(--elem-space);
+}
+
+.attr-cell.active.mirage {
+    background: rgba(204, 204, 204, 0.3);
+    border: 1px solid var(--elem-mirage);
+}
+
+/* Arts List */
+.arts-list-container {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.art-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+    border-left: 3px solid transparent;
+    transition: all 0.2s;
+    animation: slideIn 0.3s ease-out;
+}
+
+.art-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateX(5px);
+}
+
+.art-card[data-element="Earth"] {
+    border-left-color: var(--elem-earth);
+}
+
+.art-card[data-element="Water"] {
+    border-left-color: var(--elem-water);
+}
+
+.art-card[data-element="Fire"] {
+    border-left-color: var(--elem-fire);
+}
+
+.art-card[data-element="Wind"] {
+    border-left-color: var(--elem-wind);
+}
+
+.art-card[data-element="Time"] {
+    border-left-color: var(--elem-time);
+}
+
+.art-card[data-element="Space"] {
+    border-left-color: var(--elem-space);
+}
+
+.art-card[data-element="Mirage"] {
+    border-left-color: var(--elem-mirage);
+}
+
+.art-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.3rem;
+}
+
+.art-name {
+    font-weight: 600;
+    color: #fff;
+}
+
+.art-type {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+}
+
+.art-desc {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.4;
+}
+
+.empty-state,
+.placeholder-text {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.3);
+    margin-top: 2rem;
+    font-style: italic;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    transition: opacity 0.3s;
+}
+
+.modal.hidden {
+    display: none;
+    opacity: 0;
+}
+
+.modal-content {
+    width: 600px;
+    max-height: 80vh;
+    background: #0f172a;
+    /* Solid dark bg for modal to ensure readability */
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 0 50px rgba(51, 153, 255, 0.2);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 1rem;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #fff;
+}
+
+.orbment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 1rem;
+    overflow-y: auto;
+    max-height: 50vh;
+    padding-right: 5px;
+}
+
+.orbment-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+}
+
+.orbment-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--primary-color);
+}
+
+.orbment-item .name {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    display: block;
+}
+
+.orbment-item .stats {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.element-filters {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary-color);
+    color: #000;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+/* Suggestion UI */
+.action-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.4rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    transition: all 0.2s;
+}
+
+.action-btn:hover {
+    background: var(--primary-color);
+    color: #000;
+    box-shadow: 0 0 15px rgba(51, 153, 255, 0.4);
+}
+
+.primary-btn {
+    background: var(--primary-color);
+    color: #000;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.2s;
+    display: block;
+    margin: 1rem auto 0;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(51, 153, 255, 0.5);
+}
+
+.arts-selection-container {
+    display: flex;
+    flex-direction: column;
+    height: 60vh;
+}
+
+.arts-filter {
+    margin-bottom: 1rem;
+}
+
+.arts-filter input {
+    width: 100%;
+    padding: 0.8rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    color: #fff;
+    border-radius: 4px;
+}
+
+.arts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    overflow-y: auto;
+    flex: 1;
+    padding-right: 5px;
+}
+
+.art-select-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.art-select-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.art-select-item.selected {
+    border-color: var(--primary-color);
+    background: rgba(51, 153, 255, 0.1);
+}
+
+.art-select-item .name {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.modal-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 1rem;
+    padding-top: 1rem;
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sora no Kiseki 1st - Orbment Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="icon">✨</span>
+                <h1>导力器系统 <small>Sora no Kiseki FC</small></h1>
+            </div>
+            <div class="user-profile">
+                <span>游击士</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="config-panel glass-panel">
+                <div class="panel-header">
+                    <h2>导力器配置</h2>
+                    <div class="character-select-wrapper">
+                        <select id="character-select">
+                            <option value="" disabled selected>选择角色</option>
+                            <!-- Options populated by JS -->
+                        </select>
+                        <span class="select-arrow">▼</span>
+                    </div>
+                </div>
+
+                <div id="orbment-lines-container" class="lines-container">
+                    <!-- Lines and Slots will be rendered here -->
+                    <div class="placeholder-text">请选择一个角色以开始.</div>
+                </div>
+
+                <div class="attributes-summary-panel">
+                    <h3>属性合计 (Effective Attributes)</h3>
+                    <div id="attributes-summary-table" class="attr-table">
+                        <!-- Table rendered by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <section class="results-panel glass-panel">
+                <div class="panel-header">
+                    <h2>导力魔法</h2>
+                    <div class="actions">
+                        <button id="btn-suggest" class="action-btn">自动配装</button>
+                    </div>
+                </div>
+
+                <div class="ep-display" id="total-ep"
+                    style="margin-bottom: 1rem; text-align: right; font-size: 0.9em; color: rgba(255,255,255,0.6);">
+                    EP: <span>0</span>
+                </div>
+
+
+
+                <div class="arts-list-container" id="arts-list">
+                    <!-- Arts will be rendered here -->
+                    <div class="empty-state">暂无魔法激活.</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Orbment Selection Modal -->
+    <div id="orbment-modal" class="modal hidden">
+        <div class="modal-content glass-panel">
+            <div class="modal-header">
+                <h3>选择结晶回路</h3>
+                <button id="close-modal" class="close-btn">×</button>
+            </div>
+            <div class="orbment-filter">
+                <input type="text" id="orbment-search" placeholder="搜索回路...">
+                <div class="element-filters" id="element-filters">
+                    <button class="filter-btn active" data-element="all">全部</button>
+                    <button class="filter-btn" data-element="Earth">地</button>
+                    <button class="filter-btn" data-element="Water">水</button>
+                    <button class="filter-btn" data-element="Fire">火</button>
+                    <button class="filter-btn" data-element="Wind">风</button>
+                    <button class="filter-btn" data-element="Time">时</button>
+                    <button class="filter-btn" data-element="Space">空</button>
+                    <button class="filter-btn" data-element="Mirage">幻</button>
+                </div>
+            </div>
+            <div class="orbment-grid" id="orbment-grid">
+                <!-- Orbment items populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Suggestion Modal -->
+    <div id="suggestion-modal" class="modal hidden">
+        <div class="modal-content glass-panel" style="width: 800px;">
+            <div class="modal-header">
+                <h3>选择目标魔法</h3>
+                <button id="close-suggestion-modal" class="close-btn">×</button>
+            </div>
+            <div class="arts-selection-container">
+                <div class="arts-filter">
+                    <input type="text" id="arts-search" placeholder="搜索魔法...">
+                </div>
+                <div class="arts-grid" id="arts-selection-grid">
+                    <!-- Checkboxes for arts -->
+                </div>
+                <div class="modal-footer">
+                    <button id="btn-generate-setup" class="primary-btn">生成配置</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
